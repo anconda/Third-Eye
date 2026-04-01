@@ -1,0 +1,384 @@
+/* ===================================
+   THIRD EYE — MYSTICAL DARK THEME
+   =================================== */
+
+/* --- Global Reset & Root --- */
+.root {
+    -fx-background-color: #0a0710;
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-text-fill: #d8ccf0;
+}
+
+/* --- Login Screen --- */
+.login-root {
+    -fx-background-color: linear-gradient(to bottom right, #050308, #1a0b36);
+}
+
+.login-glass-card {
+    -fx-background-color: rgba(20, 10, 40, 0.4);
+    -fx-border-color: rgba(180, 106, 255, 0.3);
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-padding: 45px 50px;
+    -fx-pref-width: 380px;
+    -fx-max-width: 380px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.6), 40, 0, 0, 10);
+}
+
+.login-header {
+    -fx-background-color: transparent;
+}
+
+.login-panel {
+    -fx-background-color: transparent;
+}
+
+.login-tagline {
+    -fx-font-size: 13px;
+    -fx-text-fill: #5a4a7a;
+    -fx-font-style: italic;
+}
+
+.panel-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e8deff;
+}
+
+.panel-sub {
+    -fx-font-size: 13px;
+    -fx-text-fill: #6b5a8a;
+}
+
+/* --- App Title (Third Eye) --- */
+.title {
+    -fx-font-size: 52px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #d4a8ff;
+    -fx-effect: dropshadow(gaussian, rgba(180, 100, 255, 0.7), 30, 0, 0, 0);
+}
+
+.subtitle {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e8deff;
+}
+
+/* --- Top Bar --- */
+.top-bar {
+    -fx-background-color: rgba(20, 10, 40, 0.95);
+    -fx-border-color: transparent transparent #2a1a4a transparent;
+    -fx-border-width: 1px;
+}
+
+/* --- Vault Screen Pane --- */
+.vault-pane {
+    -fx-background-color: #0a0710;
+}
+
+/* --- Text Fields --- */
+.text-field, .password-field {
+    -fx-background-color: rgba(100, 60, 180, 0.08);
+    -fx-text-fill: #e8deff;
+    -fx-prompt-text-fill: #4a3a6a;
+    -fx-border-color: #2a1a4a;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 11px 14px;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #b46aff;
+    -fx-background-color: rgba(180, 106, 255, 0.07);
+}
+
+/* --- Labels --- */
+.label {
+    -fx-text-fill: #8a70b0;
+    -fx-font-size: 13px;
+}
+
+/* --- Combo Box (Vault Picker) --- */
+.combo-box {
+    -fx-background-color: rgba(100, 60, 180, 0.08);
+    -fx-border-color: #2a1a4a;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 4px;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #d8ccf0;
+    -fx-background-color: transparent;
+    -fx-font-size: 14px;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #14082c;
+    -fx-border-color: #2a1a4a;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.combo-box-popup .list-cell {
+    -fx-text-fill: #d8ccf0;
+    -fx-background-color: transparent;
+    -fx-padding: 10px 14px;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: rgba(180, 106, 255, 0.2);
+    -fx-text-fill: white;
+}
+
+.combo-box .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.combo-box .arrow {
+    -fx-background-color: #5a3a8a;
+}
+
+/* --- Primary Button (Purple Glow) --- */
+.primary-btn {
+    -fx-background-color: linear-gradient(to right, #7b2ff7, #b46aff);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 12px 28px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-font-size: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(180, 106, 255, 0.4), 12, 0, 0, 3);
+}
+
+.primary-btn:hover {
+    -fx-background-color: linear-gradient(to right, #9040ff, #c97fff);
+    -fx-effect: dropshadow(gaussian, rgba(180, 106, 255, 0.65), 18, 0, 0, 4);
+}
+
+/* --- Accent Button (Gold/Amber - Create Vault) --- */
+.accent-btn {
+    -fx-background-color: linear-gradient(to right, #c47d00, #f0a800);
+    -fx-text-fill: #0a0710;
+    -fx-font-weight: bold;
+    -fx-padding: 12px 28px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-font-size: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(240, 168, 0, 0.4), 12, 0, 0, 3);
+}
+
+.accent-btn:hover {
+    -fx-background-color: linear-gradient(to right, #d98e00, #ffbd15);
+    -fx-effect: dropshadow(gaussian, rgba(240, 168, 0, 0.6), 18, 0, 0, 4);
+}
+
+/* --- Secondary Button (Outline Purple) --- */
+.secondary-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #b46aff;
+    -fx-border-color: #4a2a7a;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+    -fx-font-size: 13px;
+}
+
+.secondary-btn:hover {
+    -fx-background-color: rgba(180, 106, 255, 0.12);
+    -fx-border-color: #b46aff;
+}
+
+/* --- Ghost Button (Refresh) --- */
+.ghost-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #4a3a6a;
+    -fx-border-color: transparent;
+    -fx-padding: 4px 8px;
+    -fx-cursor: hand;
+    -fx-font-size: 12px;
+}
+
+.ghost-btn:hover {
+    -fx-text-fill: #8a70b0;
+}
+
+/* --- CheckBox --- */
+.check-box {
+    -fx-text-fill: #8a70b0;
+    -fx-font-size: 13px;
+}
+
+.check-box .box {
+    -fx-background-color: rgba(100, 60, 180, 0.08);
+    -fx-border-color: #2a1a4a;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #b46aff;
+    -fx-border-color: #b46aff;
+}
+
+/* --- List View --- */
+.list-view {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 4px;
+}
+
+.list-cell {
+    -fx-text-fill: #d8ccf0;
+    -fx-font-size: 15px;
+    -fx-padding: 14px 18px;
+    -fx-background-color: rgba(120, 60, 200, 0.04);
+    -fx-border-color: transparent transparent rgba(60, 20, 100, 0.5) transparent;
+    -fx-border-width: 1px;
+}
+
+.list-cell:filled:selected, .list-cell:filled:selected:focused {
+    -fx-background-color: rgba(180, 106, 255, 0.1);
+    -fx-border-color: transparent transparent transparent #b46aff;
+    -fx-border-width: 3px;
+    -fx-text-fill: white;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: rgba(120, 60, 200, 0.1);
+}
+
+.list-cell:empty {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+/* --- Password Strength Meter --- */
+.strength-track {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+    -fx-background-radius: 4px;
+    -fx-pref-height: 6px;
+    -fx-min-height: 6px;
+    -fx-max-height: 6px;
+}
+
+.strength-fill {
+    -fx-background-radius: 4px;
+    -fx-pref-height: 6px;
+    -fx-min-height: 6px;
+    -fx-max-height: 6px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 4, 0, 0, 1);
+}
+
+.strength-label {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+/* --- Custom Title Bar --- */
+.custom-title-bar {
+    -fx-background-color: #050308;
+    -fx-padding: 0 0 0 14px;
+    -fx-border-color: transparent transparent #1a102a transparent;
+    -fx-border-width: 1px;
+    -fx-min-height: 38px;
+    -fx-pref-height: 38px;
+    -fx-max-height: 38px;
+}
+.window-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #6a5a8a;
+    -fx-cursor: hand;
+    -fx-font-size: 13px;
+    -fx-padding: 0 18px;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+    -fx-min-height: 38px;
+    -fx-pref-height: 38px;
+    -fx-max-height: 38px;
+    -fx-alignment: CENTER;
+}
+.window-btn:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-text-fill: white;
+}
+.window-btn-close:hover {
+    -fx-background-color: #e81123;
+    -fx-text-fill: white;
+}
+
+/* --- Text Area (Notes) --- */
+.text-area {
+    -fx-background-color: transparent;
+    -fx-text-fill: #e8deff;
+    -fx-prompt-text-fill: #4a3a6a;
+    -fx-font-size: 13px;
+    -fx-border-color: #2a1a4a;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 4px;
+}
+.text-area .content {
+    -fx-background-color: rgba(100, 60, 180, 0.08);
+    -fx-background-radius: 6px;
+    -fx-padding: 8px;
+}
+.text-area:focused {
+    -fx-border-color: #b46aff;
+}
+.text-area:focused .content {
+    -fx-background-color: rgba(180, 106, 255, 0.07);
+}
+
+/* --- Scroll Bars --- */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+.scroll-bar .track {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+.scroll-bar .thumb {
+    -fx-background-color: rgba(100, 60, 150, 0.3);
+    -fx-background-radius: 10px;
+}
+.scroll-bar .thumb:hover {
+    -fx-background-color: rgba(150, 100, 200, 0.6);
+}
+.scroll-bar .increment-button, .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 0;
+    -fx-padding: 0 0 0 0;
+}
+.scroll-bar .increment-arrow, .scroll-bar .decrement-arrow {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+/* --- Breach Radar Badges --- */
+.breach-scanning {
+    -fx-background-color: rgba(180, 106, 255, 0.15);
+    -fx-text-fill: #b46aff;
+    -fx-font-size: 11px;
+    -fx-padding: 3px 8px;
+    -fx-background-radius: 12px;
+}
+.breach-safe {
+    -fx-background-color: rgba(46, 204, 113, 0.15);
+    -fx-text-fill: #2ecc71;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 3px 8px;
+    -fx-background-radius: 12px;
+}
+.breach-danger {
+    -fx-background-color: rgba(231, 76, 60, 0.15);
+    -fx-text-fill: #ff4a4a;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 3px 8px;
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(gaussian, rgba(231, 76, 60, 0.4), 6, 0, 0, 0);
+}

@@ -1,0 +1,205 @@
+/* =====================================================================
+   THIRD EYE - LIGHT MODE OVERRIDE STYLESHEET
+   Loaded on top of styles.css when Light Mode is enabled.
+   All -fx- overrides target JavaFX-specific properties.
+   ===================================================================== */
+
+/* --- Root & Background --- */
+.vault-pane, .vault-root, .login-root {
+    -fx-background-color: #f2f0f8;
+}
+
+/* --- Custom Title Bar --- */
+.custom-title-bar {
+    -fx-background-color: #e8e4f4;
+    -fx-border-color: transparent transparent #d0cce8 transparent;
+    -fx-border-width: 0 0 1px 0;
+}
+
+/* --- Top Application Bar --- */
+.top-bar {
+    -fx-background-color: #eceaf8;
+    -fx-border-color: transparent transparent #dcd8f0 transparent;
+    -fx-border-width: 0 0 1px 0;
+}
+
+/* --- Sidebar --- */
+.sidebar {
+    -fx-background-color: #eae7f5;
+}
+.sidebar-search-box {
+    -fx-background-color: #ddd9f0;
+}
+.search-field {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #2c1a50;
+    -fx-prompt-text-fill: #9080b0;
+    -fx-border-color: #c8c0e0;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+.sidebar-bottom {
+    -fx-background-color: #e4e0f2;
+    -fx-border-color: #d0cce8 transparent transparent transparent;
+    -fx-border-width: 1px 0 0 0;
+}
+.sidebar-list {
+    -fx-background-color: transparent;
+}
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2c1a50;
+}
+.list-cell:hover {
+    -fx-background-color: rgba(120, 80, 200, 0.12);
+}
+.list-cell:selected {
+    -fx-background-color: rgba(120, 80, 200, 0.22);
+}
+
+/* --- Detail Panel --- */
+.detail-pane {
+    -fx-background-color: #f5f3fe;
+}
+
+/* --- Login Glass Card --- */
+.login-glass-card {
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-border-color: rgba(180, 160, 230, 0.4);
+    -fx-effect: dropshadow(gaussian, rgba(120, 80, 200, 0.15), 30, 0, 0, 10);
+}
+
+/* --- Text Fields & Inputs --- */
+.text-field, .password-field {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #2c1a50;
+    -fx-prompt-text-fill: #9080b0;
+    -fx-border-color: #c8c0e0;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #8060c0;
+    -fx-background-color: #faf9ff;
+}
+.text-area {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #2c1a50;
+    -fx-border-color: #c8c0e0;
+    -fx-border-radius: 8px;
+}
+.text-area:focused {
+    -fx-border-color: #8060c0;
+}
+.text-area .content {
+    -fx-background-color: #ffffff;
+}
+
+/* --- Labels and Titles --- */
+.title {
+    -fx-text-fill: #3c1a70;
+}
+.panel-title {
+    -fx-text-fill: #3c1a70;
+}
+.login-tagline {
+    -fx-text-fill: #7060a0;
+}
+
+/* --- Buttons --- */
+.primary-btn {
+    -fx-background-color: #6d3cbf;
+    -fx-text-fill: #ffffff;
+}
+.primary-btn:hover {
+    -fx-background-color: #7e4ad4;
+}
+.secondary-btn {
+    -fx-background-color: rgba(120, 80, 200, 0.12);
+    -fx-text-fill: #5030a0;
+    -fx-border-color: rgba(120, 80, 200, 0.3);
+}
+.secondary-btn:hover {
+    -fx-background-color: rgba(120, 80, 200, 0.22);
+}
+.accent-btn {
+    -fx-background-color: linear-gradient(to right, #7c4dff, #5030a0);
+    -fx-text-fill: #ffffff;
+}
+.ghost-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #6040b0;
+}
+.ghost-btn:hover {
+    -fx-background-color: rgba(120, 80, 200, 0.12);
+    -fx-text-fill: #4020a0;
+}
+
+/* --- Section Headers in Detail View --- */
+.field-section-header {
+    -fx-background-color: rgba(120, 80, 200, 0.08);
+    -fx-text-fill: #6040a0;
+    -fx-border-color: rgba(120, 80, 200, 0.15) transparent transparent transparent;
+    -fx-border-width: 1px 0 0 0;
+}
+
+/* --- Scroll Bars --- */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+.scroll-bar .track {
+    -fx-background-color: rgba(120, 80, 200, 0.05);
+}
+.scroll-bar .thumb {
+    -fx-background-color: rgba(120, 80, 200, 0.2);
+    -fx-background-radius: 10px;
+}
+.scroll-bar .thumb:hover {
+    -fx-background-color: rgba(120, 80, 200, 0.4);
+}
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+/* --- ComboBox --- */
+.combo-box {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #2c1a50;
+    -fx-border-color: #c8c0e0;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+.combo-box .list-cell {
+    -fx-text-fill: #2c1a50;
+}
+.combo-box-popup .list-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #c8c0e0;
+}
+.combo-box-popup .list-cell {
+    -fx-text-fill: #2c1a50;
+    -fx-background-color: #ffffff;
+}
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: rgba(120, 80, 200, 0.12);
+}
+
+/* --- Window Buttons  --- */
+.window-btn {
+    -fx-text-fill: #5a4a7a;
+}
+.window-btn:hover {
+    -fx-background-color: rgba(120, 80, 200, 0.18);
+    -fx-text-fill: #2c1a50;
+}
+.window-btn-close:hover {
+    -fx-background-color: #e04060;
+    -fx-text-fill: white;
+}
